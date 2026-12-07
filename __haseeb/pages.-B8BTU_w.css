@@ -1,0 +1,1 @@
+:root{--brand:#0891b2;--brand-dark:#0e7490;--brand-soft:#ecfeff;--brand-ink:#164e63}.bg-brand{background-color:var(--brand)}.text-brand{color:var(--brand)}section{scroll-margin-top:5rem}.line-clamp-6{-webkit-line-clamp:6;-webkit-box-orient:vertical;display:-webkit-box;overflow:hidden}

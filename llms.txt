@@ -1,0 +1,9 @@
+# /DOX Clinical | Specialist Dental Practice/
+
+Canonical Origin: https://haseeb-demo.github.io/dox-clinical-specialist-dental-practice
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/dox-clinical-specialist-dental-practice/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/dox-clinical-specialist-dental-practice/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/dox-clinical-specialist-dental-practice/robots.txt): Crawler rules and permissions.
